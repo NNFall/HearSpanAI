@@ -3,11 +3,12 @@
   <p><strong>Транскрипция разговора и ответы с контекстом для Windows</strong></p>
   <p>
     <img alt="Платформа: Windows 10 и 11 x64" src="https://img.shields.io/badge/Windows-10%20%7C%2011%20x64-1464ce">
-    <img alt="Версия 0.9.0" src="https://img.shields.io/badge/version-0.9.0-107968">
+    <img alt="Предварительная версия 0.9.0" src="https://img.shields.io/badge/preview-0.9.0-107968">
     <img alt="Исходный код закрыт" src="https://img.shields.io/badge/source-closed-434851">
   </p>
   <p>
-    <a href="https://github.com/NNFall/HearSpanAI/releases/tag/v0.9.0"><strong>Скачать 0.9.0 для Windows</strong></a>
+    <a href="https://github.com/NNFall/HearSpanAI/releases/tag/v0.9.0"><strong>Попробовать 0.9.0 для Windows</strong></a>
+    · <a href="https://github.com/NNFall/HearSpanAI/releases/latest">Стабильный выпуск</a>
     · <a href="docs/installation.md">Установка</a>
     · <a href="https://hearspan-ai.ru/">Сайт</a>
     · <a href="https://t.me/HearSpan_bot?start=github">Telegram</a>
@@ -22,6 +23,8 @@
 *Пример разговора вымышлен. Подписи участников здесь заданы для иллюстрации. Для общего аудиопотока приложение показывает «Речь» и не угадывает, кто говорил.*
 
 ## Первый разговор
+
+**0.9.0 доступна для ручной установки.** Это предварительный выпуск. Если проверка обновлений сообщает, что у вас установлена последняя стабильная версия, это нормально. Дальше показан интерфейс 0.9.0.
 
 1. Установите [HearSpan-Setup-0.9.0.exe](https://github.com/NNFall/HearSpanAI/releases/download/v0.9.0/HearSpan-Setup-0.9.0.exe). Отдельно устанавливать Python не нужно. [Как сверить SHA-256](docs/installation.md).
 2. Откройте **Настройки → Готовность**. В разделе **Звук** выберите микрофон и устройство, в котором слышите собеседника.
